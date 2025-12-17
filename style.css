@@ -1,0 +1,29 @@
+h1{
+    background-color:aqua;
+    color: black;
+    text-align: center;
+    font-family: cursive;
+    font-size: 50px;
+    font-weight: bolder;
+    border: 3px solid black;
+    border-radius: 1000px;
+    padding: 58px;
+    margin: 10px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    background-image: url(fire.c);
+}
+h2{
+    background-color: aquamarine;
+    color: black;
+    text-align: center;
+    font-family:cursive;
+    font-size: 40px;
+    font-language-override: inherit;
+}
+h1:hover{
+    color: whitesmoke;
+}
+h1:active{
+    color:yellow ora;
+}
